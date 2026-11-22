@@ -7,6 +7,11 @@ on:
   push:
     branches: [main]
     tags: ["v*"]
+    paths-ignore:
+      - "docs/**"
+      - "**/*.md"
+      - "**/*.txt"
+      - "LICENSE-*"
   workflow_dispatch:
 
 permissions:
