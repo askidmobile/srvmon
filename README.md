@@ -2,6 +2,8 @@
 
 **English** · [Русский](README.ru.md) · [中文](README.zh-CN.md)
 
+[Telegram channel](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 Self-hosted monitoring panel for your own servers: host metrics and docker containers, an SSH terminal in the browser, an AI agent that works on your servers with your approval, and Telegram alerts. Sign-in is a password plus a TOTP code (Google Authenticator and compatible apps), protected by fail2ban.
 
 The interface is a dark TUI-style dashboard (btop-like) with a green accent. The interface is available in English (default), Russian and Chinese; switch it in settings. The language also applies to Telegram messages and AI agent replies.
