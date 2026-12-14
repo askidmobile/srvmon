@@ -9,3 +9,4 @@
 
 # tsc output next to sources: Vite resolves .js before .tsx
 web/src/**/*.js
+.zcode/
